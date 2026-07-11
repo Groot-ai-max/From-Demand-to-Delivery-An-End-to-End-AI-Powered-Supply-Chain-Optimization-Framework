@@ -1,0 +1,6 @@
+From,To,Data,File
+Phase 1,Phase 4,"demand_mean=15, demand_std=4",sc_environment.py config
+Phase 2,Phase 5,transport_cost per route,supplier_features.py
+Phase 3,Phase 4,lead_time_days from scheduling,sc_environment.py config
+Phase 3,Phase 5,lead_time_days per supplier,supplier_static.csv
+Phase 4,Phase 5,disruption recovery_speed,supplier_temporal.csv

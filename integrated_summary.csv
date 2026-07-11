@@ -1,0 +1,6 @@
+Phase,Best Method,Key Metric,Feeds Into
+Phase 1 — Demand Forecasting,XGBoost,RMSE=1.0743,"Phase 4 — demand_mean=15, std=4"
+Phase 2 — Vehicle Routing,Hybrid PPO+2opt,Dist=16598,Phase 5 — transport cost feature
+Phase 3 — Scheduling,OR-Tools,Makespan=873,Phase 4+5 — lead time config
+Phase 4 — RL Simulation,Constant Order,SL=100.0% BWE=0.0000,Phase 5 — recovery speed score
+Phase 5 — Supplier Selection,ML+Fuzzy AHP+TOPSIS+Portfolio,AUC=0.9999 Score=0.9493,"Final — top suppliers [270, 326, 364]"
